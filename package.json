@@ -1,0 +1,21 @@
+{
+  "name": "adventofcode",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "workspaces": [
+    "days/*"
+  ],
+  "scripts": {
+    "day1": "npm run start -w days/day1",
+    "day2": "npm run start -w days/day2"
+  },
+  "keywords": [],
+  "author": "Aurélien Marchal",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
+}
