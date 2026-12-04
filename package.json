@@ -1,5 +1,5 @@
 {
-  "name": "adventofcode",
+  "name": "adventofcode2026",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -8,7 +8,8 @@
   ],
   "scripts": {
     "day1": "npm run start -w days/day1",
-    "day2": "npm run start -w days/day2"
+    "day2": "npm run start -w days/day2",
+    "day3": "npm run start -w days/day3"
   },
   "keywords": [],
   "author": "Aurélien Marchal",
