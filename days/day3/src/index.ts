@@ -73,7 +73,7 @@ class Map {
           if (isSquareTree) {
             count++;
             console.log(
-              `Found tree at (${i}, ${j}), (${i2}, ${j}), (${i}, ${
+              `Found tree square at (${i}, ${j}), (${i2}, ${j}), (${i}, ${
                 j + squareSize
               }), (${i2}, ${j + squareSize})`
             );
@@ -118,9 +118,9 @@ class Map {
             if (isSquareTree) {
               count++;
               console.log(
-                `Found tree at (${i}, ${j}), (${i2}, ${j2}), (${i2 - dy}, ${
-                  j2 + dx
-                }), (${i - dy}, ${j + dx})`
+                `Found tree square at (${i}, ${j}), (${i2}, ${j2}), (${
+                  i2 - dy
+                }, ${j2 + dx}), (${i - dy}, ${j + dx})`
               );
             }
           }
