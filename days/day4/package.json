@@ -1,0 +1,14 @@
+{
+  "name": "day4",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4",
+    "esbuild": "^0.24",
+    "@types/node": "^22"
+  }
+}
