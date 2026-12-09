@@ -115,7 +115,7 @@ class ReplaceButton extends Button {
     let numberString = numberOnScreen.toString();
     numberString = numberString.replaceAll(
       this.A.toString(),
-      this.B.toString()
+      this.B.toString(),
     );
 
     const result = Number.parseInt(numberString);
@@ -171,14 +171,14 @@ function findEveryNumberPossibleWith3Buttons(buttons: Button[]): number[] {
         const button3 = buttons[i3]!;
 
         const finalNumberOnScreen = button1.applyOperation(
-          button2.applyOperation(button3.applyOperation(0))
+          button2.applyOperation(button3.applyOperation(0)),
         );
 
         possibleNumberSet.add(finalNumberOnScreen);
       }
 
       const finalNumberOnScreen = button1.applyOperation(
-        button2.applyOperation(0)
+        button2.applyOperation(0),
       );
 
       possibleNumberSet.add(finalNumberOnScreen);
@@ -207,7 +207,7 @@ function findEveryNumberPossibleWith4Digits(buttons: Button[]): number[] {
     console.log(
       `old size : ${possibleNumberSet.size} | new size : ${
         newPossibleNumberSet.size
-      }; Growing by ${newPossibleNumberSet.size - possibleNumberSet.size}`
+      }; Growing by ${newPossibleNumberSet.size - possibleNumberSet.size}`,
     );
   }
 

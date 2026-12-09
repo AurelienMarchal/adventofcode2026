@@ -43,14 +43,14 @@ function findMinSequenceForBarCode(barcode: string): string {
     for (const possibleSequence of getAllPossileSequenceCombinationsOfSize(
       colorsInBarcode,
       barcode.length,
-      sequenceLength
+      sequenceLength,
     )) {
       //console.log("Possible sequence : " + possibleSequence);
       sequencesTested++;
       //The first found has the min length
       if (isSequenceOfInstructionValid(barcode, possibleSequence)) {
         console.log(
-          `Found min sequence with (${sequencesTested}) sequences tested`
+          `Found min sequence with (${sequencesTested}) sequences tested`,
         );
         return possibleSequence;
       }
@@ -154,7 +154,7 @@ function findMinSequenceForBarCode_v2(barcode: string): string {
   }
 
   console.log(
-    `v2 Found min sequence with (${sequencesTested}) sequences tested`
+    `v2 Found min sequence with (${sequencesTested}) sequences tested`,
   );
 
   return finalMinSequence;
@@ -163,7 +163,7 @@ function findMinSequenceForBarCode_v2(barcode: string): string {
 function* getAllPossileSequenceCombinationsOfSize(
   colorsInBarcode: string,
   barcodeLength: number,
-  sequenceLength: number
+  sequenceLength: number,
 ): Generator<string> {
   const nbOfDifferentLetters = colorsInBarcode.length;
 
@@ -177,7 +177,7 @@ function* getAllPossileSequenceCombinationsOfSize(
   //if sequenceLength = 3 sequenceIndexes = [0, 0, 0]
   const sequenceIndexes: number[] = Array.from(
     { length: sequenceLength },
-    () => 0
+    () => 0,
   );
 
   //console.log(sequenceIndexes);
@@ -210,7 +210,7 @@ function* getAllPossileSequenceCombinationsOfSize(
 
 function isSequenceOfInstructionValid(
   barcode: string,
-  sequence: string
+  sequence: string,
 ): boolean {
   const sequenceLength = sequence.length;
   if (sequenceLength > barcode.length || sequenceLength === 0) {
@@ -251,7 +251,7 @@ function challenge1() {
       //const minSequence_v2 = findMinSequenceForBarCode_v2(barcode);
       totalCost += minSequence.length;
       console.log(
-        `One of min sequences for barcode [${barcode}] is [${minSequence}] with a cost of (${minSequence.length}). Total cost (${totalCost})`
+        `One of min sequences for barcode [${barcode}] is [${minSequence}] with a cost of (${minSequence.length}). Total cost (${totalCost})`,
       );
     }
 
@@ -271,7 +271,7 @@ function challenge2() {
     const minSequence = findMinSequenceForBarCode_v2(barcode);
     totalCost += minSequence.length;
     console.log(
-      `One of min sequences for barcode with length [${barcode.length}] is [${minSequence}] with a cost of (${minSequence.length}). Total cost (${totalCost})`
+      `One of min sequences for barcode with length [${barcode.length}] is [${minSequence}] with a cost of (${minSequence.length}). Total cost (${totalCost})`,
     );
 
     console.log(`RESULT CHALLENGE 2 : ${totalCost}`);
