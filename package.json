@@ -14,7 +14,8 @@
     "day5": "npm run start -w days/day5",
     "day6": "npm run start -w days/day6",
     "day7": "npm run start -w days/day7",
-    "day8": "npm run start -w days/day8"
+    "day8": "npm run start -w days/day8",
+    "day9": "npm run start -w days/day9"
   },
   "keywords": [],
   "author": "Aurélien Marchal",
